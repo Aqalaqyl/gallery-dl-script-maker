@@ -1,0 +1,18 @@
+{
+  "posts": [
+    {
+      "title": "Example post",
+      "media": "https://www.redgifs.com/watch/example123",
+      "comments": [
+        "Nice one: https://preview.redd.it/abc123.png"
+      ]
+    },
+    {
+      "url": "https://preview.redd.it/xyz789.jpg?width=1080",
+      "related": {
+        "gif": "https://www.redgifs.com/watch/another-one"
+      }
+    }
+  ],
+  "duplicate": "https://www.redgifs.com/watch/example123"
+}
